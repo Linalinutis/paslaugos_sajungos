@@ -1,0 +1,23 @@
+menuo,paslauga,kodas,versija,valandos,kaina_eur_val,asmens_dydis_eur_val,is_viso,valstybe,savivaldybe,asmens_suma,pastaba
+2026-07,laikinas_atokvepis,LA-1,galutine,54,12.00,0.30,648.00,0.00,631.80,16.20,
+2026-07,laikinas_atokvepis,LA-2,galutine,0,12.00,0.11,0.00,0.00,0.00,0.00,paslauga neteikta
+2026-07,laikinas_atokvepis,LA-3,galutine,60,12.00,0.32,720.00,0.00,700.80,19.20,
+2026-09,laikinas_atokvepis,LA-1,galutine,60,12.00,0.30,720.00,0.00,702.00,18.00,
+2026-09,laikinas_atokvepis,LA-2,galutine,51,12.00,0.11,612.00,0.00,606.39,5.61,sprendimas galiojo iki 2026-09-25 - patikrinti ar visos 51 val. iki jo pabaigos
+2026-09,laikinas_atokvepis,LA-3,galutine,60,12.00,0.32,720.00,0.00,700.80,19.20,
+2026-10,laikinas_atokvepis,LA-2,neapmoketa,35,12.00,0.11,420.00,0.00,416.15,3.85,neapmoketa - sprendimas pasibaiges 2026-09-25
+2026-11,laikinas_atokvepis,LA-4,galutine,40,12.00,0.20,480.00,472.00,0.00,8.00,
+2026-12,laikinas_atokvepis,LA-4,planuota,60,12.00,0.20,720.00,708.00,0.00,12.00,valandos planuotos - patikslinti po menesio pabaigos
+2026-09,pagalba_i_namus,PN-1,galutine,40,12.00,3.32,480.00,0.00,347.20,132.80,
+2026-09,pagalba_i_namus,PN-2,galutine,40,12.00,3.81,480.00,0.00,327.60,152.40,
+2026-09,asmenine_pagalba,AP-01,galutine,112,12.00,,1344.00,1271.73,0.00,72.27,
+2026-09,asmenine_pagalba,AP-02,galutine,80,12.00,,960.00,960.00,0.00,0.00,
+2026-09,asmenine_pagalba,AP-03,galutine,100,12.00,,1200.00,1200.00,0.00,0.00,tas pats prižiūrimas asmuo kaip LA-2 - patikrinti paslaugu derinima
+2026-09,asmenine_pagalba,AP-04,galutine,120,12.00,,1440.00,1367.73,0.00,72.27,pagal veliausia informacija asmenine pagalba negaunamas - patikslinti
+2026-09,asmenine_pagalba,AP-05,galutine,84,12.00,,1008.00,942.30,0.00,65.70,
+2026-09,asmenine_pagalba,AP-06,galutine,96,12.00,,1152.00,1038.12,0.00,113.88,
+2026-09,asmenine_pagalba,AP-07,galutine,160,12.00,,1920.00,1810.50,0.00,109.50,
+2026-09,asmenine_pagalba,AP-08,galutine,24,12.00,,288.00,244.80,0.00,43.20,
+2026-09,asmenine_pagalba,AP-09,galutine,100,12.00,,1200.00,1086.12,0.00,113.88,tas pats asmuo kaip LA-3 prižiūrimas - patikrinti paslaugu derinima
+2026-09,asmenine_pagalba,AP-10,galutine,40,12.00,,480.00,407.73,0.00,72.27,
+2026-09,asmenine_pagalba,AP-11,galutine,80,12.00,,960.00,894.30,0.00,65.70,

@@ -1,0 +1,14 @@
+# Asmens duomenys – niekada į viešą saugyklą
+privatu/
+*.pdf
+!formos/*.pdf
+*_su_vardais*
+*.zip
+
+# Excel laikini failai
+~$*.xlsx
+*.tmp
+
+# Python
+__pycache__/
+.venv/
