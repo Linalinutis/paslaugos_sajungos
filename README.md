@@ -11,6 +11,7 @@ Paslaugos: **laikinas atokvėpis**, **pagalba į namus**, **asmeninė pagalba**.
 | Aplankas | Turinys |
 |---|---|
 | `docs/laikino-atokvepio-instrukcija.md` | Mėnesio pažymos, ketvirčio ir metinės suvestinės pildymo tvarka |
+| `docs/biudzeto-ketvirtines-ataskaitos.md` | Ketvirtinės biudžeto ataskaitos (3 ir 4 priedai) pagal finansavimo sutartį, kaip nedubliuoti |
 | `docs/duomenu-analize-2026.md` | 2026 m. duomenų analizė, radiniai ir pasiūlymai |
 | `sablonai/Laikino_atokvepio_kontroles_sablonas.xlsx` | Excel kontrolės šablonas (registras tuščias) |
 | `formos/` | Tuščios savivaldybės asmeninės pagalbos formos (3 ir 4 priedai) |
