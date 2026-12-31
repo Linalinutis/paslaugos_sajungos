@@ -1,91 +1,106 @@
-# Laikino atokvėpio kompensavimo pažymų pildymo instrukcija
+# Laikino atokvėpio ataskaitų instrukcija
 
-Parengta 2026-12-15, atnaujinta 2026-12-17. Gavėjų vardai ir gimimo datos šioje viešoje versijoje praleisti.
+Atnaujinta 2026-12-31 pagal laikino atokvėpio paslaugos teikimo ir lėšų kompensavimo sutartį (savivaldybės forma), sprendimą dėl socialinių paslaugų skyrimo ir pažymą apie mokėjimo dydį. Asmens duomenys šioje viešoje versijoje praleisti. Originalai – SharePoint „Paslaugų dokumentai“.
 
 ## Santrauka
 
-| Laikotarpis | Kas pateikiama | Kam | Kada |
-|---|---|---|---|
-| Mėnuo | Laikino atokvėpio paslaugos lėšų kompensavimo pažyma (PDF, ZebraSign) | Savivaldybės Socialinės paramos skyriui | Mėnesio pradžioje už praėjusį mėnesį (2026 m. – 3–6 d.) |
-| Ketvirtis | 3 mėnesių pažymų suma | Vidinei kontrolei; savivaldybei – jei prašo | Po ketvirčio paskutinės pažymos |
-| Metai | 12 mėnesių pažymų suma | Vidinei kontrolei, metinei veiklos ataskaitai | Terminas nerastas – patikslinti su savivaldybe |
+Savivaldybei teikiamos **trys ataskaitos**:
 
-## Pagrindinės taisyklės
+| Laikotarpis | Ataskaita | Terminas | Sutarties p. |
+|---|---|---|---|
+| Mėnuo | Lėšų kompensavimo pažyma (1 priedas), pasirašyta ZebraSign | Per pirmas **5 darbo dienas** kito mėnesio | 3.2 |
+| Ketvirtis ir metai | Biudžeto išlaidų sąmatos vykdymo ataskaita, **forma Nr. 2** (sutrumpinta, 2 priedas) | Per **10 kalendorinių dienų** po ketvirčio / metų | 3.4 |
+| Ketvirtis ir metai | Buhalterinės apskaitos dokumentų, pagrindžiančių lėšų panaudojimą, **suvestinė** (3 priedas) | Per **10 kalendorinių dienų** | 3.4 |
+
+Savivaldybė lėšas kompensuoja per 20 darbo dienų nuo pažymos gavimo (3.3 p.).
+
+Ketvirčio ataskaitos pildomos taip pat, kaip aprašyta [biudzeto-ketvirtines-ataskaitos.md](biudzeto-ketvirtines-ataskaitos.md). Laikino atokvėpio sutartyje forma Nr. 2 yra **2 priedas**, o dokumentų suvestinė – **3 priedas** (kitose sutartyse – 3 ir 4 priedai).
+
+## Kitos teikėjo prievolės
+
+| Prievolė | Terminas | Sutarties p. |
+|---|---|---|
+| Raštu pranešti apie paslaugos teikimo pradžią | Per 5 darbo dienas | 5.1 |
+| Parengti individualų paslaugų teikimo planą (IPTP) | Per mėnesį nuo pasirašymo | 5.3 |
+| Teikti informaciją apie lėšų panaudojimą | Pagal 3.4 p. | 5.4 |
+| Gavėjui atsisakius ar asmeniui mirus – pranešti | Nedelsiant | 5.5 |
+| Pasikeitus kainai – pranešti raštu | Per 5 darbo dienas | 2.3 |
+| Užtikrinti konfidencialumą | Visada | 5.8 |
+
+## Dydžiai ir ribos
 
 | Dydis | Taisyklė | Šaltinis |
 |---|---|---|
-| Paslaugos kaina | 12,00 Eur/val. | Sąjungos 2026-01-14 raštas Nr. S-01-14 |
-| Asmens mokėjimo dydis | Individualus kiekvienam gavėjui, Eur/val.; **neperkelti iš ankstesnės pažymos** | Savivaldybės mokėjimo pažyma (sprendimas B-TS-570, 5 p.) |
-| Finansavimo šaltinis | Valstybė, jei gavėjas tais metais paslauga dar nesinaudojo; kitaip – pagal savivaldybės nurodymą | Savivaldybės pastaba 2026-12-04 |
-| Sprendimo galiojimas | Valandos po sprendimo pabaigos neapmokamos | Savivaldybės pastaba 2026-11-09 |
-| Asmens mokėjimo riba | ≤ 40 % (I–II lygis) arba ≤ 60 % (III–IV lygis) individualios pagalbos kompensacijos | B-TS-570, 22 p. |
+| Paslaugos kaina | 12,00 Eur/val. | Sąjungos 2026-01-14 raštas S-01-14 |
+| Asmens mokėjimo dydis | Individualus, Eur/val.; imti tik iš savivaldybės mokėjimo pažymos | Pažyma apie mokėjimo dydį |
+| Asmens mokėjimo riba per mėnesį | Nurodyta mokėjimo pažymoje (40 % arba 60 % ind. pagalbos kompensacijos) | Sprendimas B-TS-570, 22 p. |
+| Valandų riba | **Sprendime nustatyta** (pvz., 166 val. per metus); sutarties 5.2 p. bendra riba – 720 val. | Sprendimas dėl paslaugų skyrimo |
+| Sprendimo galiojimas | Valandos po galiojimo pabaigos neapmokamos | Sprendimas |
 
-**Formulės**
+**Metinės valandų ribos kontrolė:** kas mėnesį sekti sukauptas valandas nuo sprendimo datos ir nuo metų pradžios. Kai likutis mažesnis nei mėnesio grafikas, suderinti su savivaldybe prieš teikiant paslaugą.
+
+## Formulės
+
 - Iš viso = valandos × 12,00
-- Asmens mokama suma = valandos × asmens mokėjimo dydis (iki centų)
+- Asmens mokama suma = valandos × asmens mokėjimo dydis (iki centų, ne daugiau kaip mėnesio riba)
 - Valstybės **arba** savivaldybės dalis = Iš viso − asmens suma; kitas šaltinis = 0,00
 
-Savivaldybės laiške parašyta „0,20 ct./val.“, bet dydis yra **eurais** (0,20 Eur/val.).
+## Mėnesio pažyma
 
-## Mėnesio pažyma – žingsniai
+1. Atnaujinti gavėjų registrą (šablono lapas „Gavejai“).
+2. Surinkti faktines valandas; neįrašyti valandų po sprendimo pabaigos ir virš metinės ribos.
+3. Užpildyti kontrolės lapą – būsena „Tvarkinga“, 0 įspėjimų (arba `python scripts/tikrinti_pazymas.py`).
+4. Perrašyti skaičius į pažymą (data – mėnesio paskutinė diena).
+5. Pasirašyti ZebraSign ir išsiųsti per 5 darbo dienas.
+6. PDF ir kontrolės lapą laikyti SharePoint, **ne GitHub**.
 
-1. Atnaujinti gavėjų registrą (šablono lapas „Gavejai“) pagal naujus savivaldybės sprendimus / mokėjimo pažymas.
-2. Surinkti faktines valandas; valandų po sprendimo pabaigos neįrašyti.
-3. Lape „Menesio_kontrole“ įrašyti mėnesio 1 d., sutarties Nr. ir valandas.
-4. Perrašyti apskaičiuotus skaičius į pažymą.
-5. Pažymos skaičius įrašyti į geltonus stulpelius – būsena „Tvarkinga“, 0 įspėjimų.
-6. Pasirašyti ZebraSign ir siųsti savivaldybei.
-7. Kontrolės lapo kopiją ir PDF laikyti „Ataskaitos/<metai>/Laikinas atokvėpis“ (SharePoint, **ne GitHub**).
+## Ketvirčio ir metų ataskaitos
 
-Jei pažyma rengiama prieš mėnesio pabaigą, valandos planuojamos – pasikeitus pateikti patikslintą pažymą.
+### Forma Nr. 2 (2 priedas)
 
-## Ketvirčio ir metinė suvestinė
-
-| Ketvirtis | Mėnesiai |
+| Laukas | Reikšmė |
 |---|---|
-| I | sausis–kovas |
-| II | balandis–birželis |
-| III | liepa–rugsėjis |
-| IV | spalis–gruodis |
+| Programa | Socialinės pagalbos paslaugų prieinamumo ir paslaugų kokybės gerinimo programa |
+| Savivaldybės kodas | 39 |
+| Programos kodas | 5 |
+| Valstybės funkcija | 10.1.2.2 |
+| Laikotarpis | I ketvirtis, pusmetis, 9 mėnesiai, metinė |
 
-- Imti tik galutines (savivaldybės priimtas) versijas.
-- Mėnesį be paslaugos žymėti 0, ne palikti tuščią.
-- Neapmokėtas valandas rodyti atskirai.
-- Tikrinti: valstybė + savivaldybė + asmens = Iš viso; Iš viso = val. × 12,00.
-- Metinę sulyginti su apskaita (pervestos ir gavėjų sumokėtos sumos).
+Stulpeliai: asignavimų planas (metams ir ataskaitiniam laikotarpiui), gauti asignavimai, panaudoti asignavimai. Eilutės pagal ekonominę klasifikaciją: 2.1.1.1.1.1 darbo užmokestis; 2.1.2.1.1.1 socialinio draudimo įmokos; 2.2.1.1.1.30 kitos prekės ir paslaugos.
 
-Automatinė patikra: `python scripts/tikrinti_pazymas.py <failas.csv>`.
+### 3 priedas – dokumentų suvestinė
+
+Kiekvienai eilutei: išlaidų straipsnis, ūkio subjektas, apskaitos dokumentas (pavadinimas, data, Nr.), ūkinės operacijos turinys, apmokėjimo dokumentas (Nr., data, suma).
+
+### Žingsniai
+
+1. Sudėti ketvirčio galutines mėnesio pažymas.
+2. Iš banko išrašo – kiek savivaldybė pervedė per ketvirtį.
+3. Iš buhalterio – darbo užmokestis ir įmokos už laikino atokvėpio valandas, žiniaraščiai, mokėjimo nurodymai.
+4. Užpildyti formą Nr. 2 ir 3 priedą; panaudota ≤ gauta.
+5. Pasirašyti ir pateikti per 10 kalendorinių dienų.
 
 ## Patikra prieš pasirašant
 
-- [ ] Asmens mokėjimo dydis iš registro, ne iš ankstesnės pažymos
-- [ ] Dydis eurais (0,20), ne centais (20)
+- [ ] Asmens mokėjimo dydis iš mokėjimo pažymos, ne iš ankstesnės pažymos
+- [ ] Dydis eurais (0,20), ne centais
 - [ ] Finansavimo šaltinis pagal savivaldybės nurodymą; kitas = 0,00
-- [ ] Sprendimas galioja visą mėnesį
-- [ ] Iš viso = valandos × 12,00
-- [ ] Valstybė + savivaldybė + asmens = Iš viso (eilutėse ir „Viso“)
-- [ ] Excel būsena „Tvarkinga“ visose eilutėse
-- [ ] Pažymos data – mėnesio paskutinė diena; rengėjo kontaktai teisingi
+- [ ] Sprendimas galioja visą mėnesį; metinė valandų riba neviršyta
+- [ ] Iš viso = valandos × 12,00; valstybė + savivaldybė + asmuo = iš viso
+- [ ] Asmens suma neviršija mėnesio ribos
+- [ ] Ketvirčio gale – forma Nr. 2 ir 3 priedas per 10 kalendorinių dienų
 
 ## 2026 m. klaidos
 
-| Mėnuo | Klaida | Priežastis | Kaip išvengti |
-|---|---|---|---|
-| 2026-12 | Asmens mokėjimas 0,15 vietoj 0,20 Eur/val. | Dydis perkeltas iš ankstesnės pažymos | Imti tik iš registro |
-| 2026-11 | Tas pats (skirtumas 2,00 Eur) | Tas pats | Tas pats |
-| 2026-11 | Savivaldybės lėšos vietoj valstybės | Gavėjas tais metais nesinaudojo – taikoma valstybė | Šaltinį imti iš registro |
-| 2026-10 | Valandos po sprendimo pabaigos (sprendimas iki 2026-09-25) | Netikrintas galiojimas | Tikrinti galiojimą prieš įrašant |
+| Klaida | Kaip išvengti |
+|---|---|
+| Asmens mokėjimo dydis perkeltas iš ankstesnės pažymos (0,15 vietoj 0,20) | Imti iš mokėjimo pažymos |
+| Savivaldybės lėšos vietoj valstybės | Šaltinį imti iš registro |
+| Valandos po sprendimo pabaigos | Tikrinti galiojimą prieš įrašant |
+| Ketvirčio ataskaitos (3.4 p.) nebuvo įtrauktos į rutiną | Kalendoriuje: 10 d. po kiekvieno ketvirčio |
 
 ## Atviri klausimai savivaldybei
 
-- [ ] Ar reikia atskirų ketvirčio / metinių atokvėpio ataskaitų, kokia forma ir terminu?
-- [ ] J2-672 sprendimo galiojimo datos ir nustatytos valandos per mėnesį.
-- [ ] Nuo kada J2-672 taikomas 0,20 Eur/val.
+- [ ] Metinė valandų riba – kalendoriniai metai ar nuo sprendimo datos?
 - [ ] Finansavimo šaltinis gavėjui, kuris tais metais paslauga jau naudojosi.
-- [ ] Ar laikinas atokvėpis įeina į SOC-07.
-
-## Šaltiniai
-
-- Vilkaviškio r. sav. tarybos 2024-09-27 sprendimas Nr. B-TS-570 (5, 22 p.)
-- Sąjungos 2026-01-14 raštas Nr. S-01-14
-- Savivaldybės Socialinės paramos skyriaus pastabos 2026-11-09, 2026-11-11, 2026-12-04, 2026-12-15
+- [ ] Ar laikinas atokvėpis įeina į statistinę ataskaitą SOC-07.
